@@ -1,0 +1,1109 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>100 Razones Para Amarte ❤️</title>
+
+    <!-- Fuente -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Iconos -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- Fondo -->
+    <div class="background"></div>
+
+    <!-- Estrellas -->
+    <div id="stars"></div>
+
+    <!-- Corazones -->
+    <div id="hearts"></div>
+
+    <!-- Barra superior -->
+    <header>
+
+        <div class="logo">
+            
+            ❤️ Danny
+
+        </div>
+
+       
+    </header>
+
+    <!-- INICIO -->
+
+    <section id="inicio">
+
+        <div class="glass">
+
+            <h1>
+
+                Hola Danny ❤️
+
+            </h1>
+
+            <p id="typing"></p>
+
+            <button id="start">
+
+                Comenzar
+
+                <i class="fa-solid fa-heart"></i>
+
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- CARTA -->
+
+    <section id="carta">
+
+        <div class="envelope">
+
+            <div class="letter">
+
+                <h2>Para ti ❤️</h2>
+
+                <p>
+
+                    Hice esta página porque quería regalarte algo diferente.
+
+                    Algo que pudieras abrir cuando quisieras y que siempre te
+                    recordara cuánto significas para mí.
+
+                    No importa cuántas palabras escriba...
+
+                    siempre sentiré que ninguna alcanza para describir lo
+                    mucho que te amo.
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- RAZONES -->
+
+    <section id="razones">
+
+        <h2>
+
+            100 razones para amarte ❤️
+
+        </h2>
+
+        <div id="cards">
+
+            <!-- Aquí aparecerán automáticamente -->
+
+        </div>
+
+        <button id="nextReason">
+
+            Siguiente razón ❤️
+
+        </button>
+
+    </section>
+
+    <!-- FINAL -->
+
+    <section id="final">
+
+        <h1>
+
+            Nunca olvides olvides lo mucho que te amo! ❤️, muack!
+
+        </h1>
+
+    </section>
+
+    <!-- Música -->
+
+    <audio id="music" loop>
+
+        <source src="audio/music.mp3" type="audio/mp3">
+
+    </audio>
+
+    <!-- Botón Música -->
+
+    <button id="musicButton">
+
+        <i class="fa-solid fa-music"></i>
+
+    </button>
+
+    <!-- Confeti -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+
+    <!-- JS -->
+
+    <script src="script.js"></script>
+
+
+
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   <style>
+  
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+
+    overflow-x:hidden;
+    background:#050510;
+    color:white;
+
+}
+
+
+.background{
+
+    position:fixed;
+
+    width:100%;
+    height:100%;
+
+    top:0;
+    left:0;
+
+    z-index:-5;
+
+    background:
+    linear-gradient(
+    130deg,
+    #0a071f,
+    #25114d,
+    #471f6f,
+    #8f2d87,
+    #ff4d8d,
+    #3d7eff);
+
+    background-size:600% 600%;
+
+    animation:fondo 18s ease infinite;
+
+}
+
+@keyframes fondo{
+
+0%{
+
+background-position:0% 50%;
+
+}
+
+50%{
+
+background-position:100% 50%;
+
+}
+
+100%{
+
+background-position:0% 50%;
+
+}
+
+}
+
+
+#stars{
+
+position:fixed;
+
+width:100%;
+height:100%;
+
+background-image:
+radial-gradient(white 1px, transparent 1px);
+
+background-size:45px 45px;
+
+opacity:.35;
+
+animation:starsMove 70s linear infinite;
+
+z-index:-4;
+
+}
+
+@keyframes starsMove{
+
+from{
+
+transform:translateY(0);
+
+}
+
+to{
+
+transform:translateY(-500px);
+
+}
+
+}
+
+
+header{
+
+position:fixed;
+
+top:25px;
+
+left:50%;
+
+transform:translateX(-50%);
+
+width:90%;
+
+display:flex;
+
+justify-content:space-between;
+
+align-items:center;
+
+padding:18px 35px;
+
+border-radius:20px;
+
+background:rgba(255,255,255,.08);
+
+backdrop-filter:blur(15px);
+
+border:1px solid rgba(255,255,255,.2);
+
+z-index:999;
+
+}
+
+.logo{
+
+font-size:25px;
+
+font-weight:700;
+
+color:#fff;
+
+}
+
+nav{
+
+display:flex;
+
+gap:35px;
+
+}
+
+nav a{
+
+text-decoration:none;
+
+color:white;
+
+font-weight:500;
+
+transition:.35s;
+
+}
+
+nav a:hover{
+
+color:#ff73b4;
+
+}
+
+
+
+section{
+
+min-height:100vh;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+flex-direction:column;
+
+padding:100px 10%;
+
+}
+
+.glass{
+
+width:750px;
+
+max-width:95%;
+
+padding:50px;
+
+border-radius:35px;
+
+background:rgba(255,255,255,.09);
+
+backdrop-filter:blur(20px);
+
+border:1px solid rgba(255,255,255,.2);
+
+box-shadow:
+
+0 0 40px rgba(255,255,255,.08);
+
+text-align:center;
+
+}
+
+.glass h1{
+
+font-size:4rem;
+
+margin-bottom:20px;
+
+}
+
+.glass p{
+
+font-size:1.2rem;
+
+line-height:35px;
+
+opacity:.9;
+
+min-height:70px;
+
+}
+
+
+button{
+
+margin-top:35px;
+
+padding:18px 40px;
+
+border:none;
+
+border-radius:50px;
+
+cursor:pointer;
+
+font-size:18px;
+
+font-weight:600;
+
+color:white;
+
+background:linear-gradient(45deg,#ff4da6,#8f5bff);
+
+transition:.35s;
+
+box-shadow:
+
+0 0 25px rgba(255,77,166,.4);
+
+}
+
+button:hover{
+
+transform:translateY(-5px);
+
+box-shadow:
+
+0 0 50px rgba(255,77,166,.8);
+
+}
+
+
+
+.envelope{
+
+width:750px;
+
+max-width:95%;
+
+padding:60px;
+
+border-radius:30px;
+
+background:rgba(255,255,255,.08);
+
+backdrop-filter:blur(20px);
+
+border:1px solid rgba(255,255,255,.2);
+
+transition:.4s;
+
+}
+
+.envelope:hover{
+
+transform:scale(1.02);
+
+}
+
+.letter h2{
+
+font-size:2.5rem;
+
+margin-bottom:20px;
+
+text-align:center;
+
+}
+
+.letter p{
+
+font-size:20px;
+
+line-height:40px;
+
+text-align:center;
+
+}
+
+
+
+#cards{
+
+display:grid;
+
+grid-template-columns:
+
+repeat(auto-fit,minmax(320px,1fr));
+
+gap:25px;
+
+width:100%;
+
+margin-top:60px;
+
+}
+
+.card{
+
+padding:30px;
+
+border-radius:25px;
+
+background:rgba(255,255,255,.08);
+
+backdrop-filter:blur(18px);
+
+border:1px solid rgba(255,255,255,.15);
+
+transition:.4s;
+
+}
+
+.card:hover{
+
+transform:
+
+translateY(-10px)
+
+scale(1.03);
+
+box-shadow:
+
+0 0 40px
+
+rgba(255,77,166,.45);
+
+}
+
+.card h3{
+
+margin-bottom:15px;
+
+font-size:28px;
+
+}
+
+.card p{
+
+line-height:32px;
+
+font-size:17px;
+
+}
+
+
+
+#final h1{
+
+font-size:4rem;
+
+margin-bottom:20px;
+
+}
+
+#final p{
+
+font-size:22px;
+
+opacity:.85;
+
+}
+
+
+
+#musicButton{
+
+position:fixed;
+
+right:30px;
+
+bottom:30px;
+
+width:65px;
+
+height:65px;
+
+border-radius:50%;
+
+padding:0;
+
+font-size:22px;
+
+z-index:999;
+
+}
+
+
+@media(max-width:900px){
+
+header{
+
+flex-direction:column;
+
+gap:15px;
+
+}
+
+nav{
+
+gap:15px;
+
+flex-wrap:wrap;
+
+justify-content:center;
+
+}
+
+.glass h1{
+
+font-size:2.8rem;
+
+}
+
+.letter h2{
+
+font-size:2rem;
+
+}
+
+.letter p{
+
+font-size:17px;
+
+line-height:32px;
+
+}
+
+}
+
+
+    </style>
+
+
+
+
+
+
+
+
+<script>
+
+/* ==========================================
+   EFECTO MÁQUINA DE ESCRIBIR
+========================================== */
+
+const texto =
+"Quiero invitarte a un pequeño viaje... ❤️";
+
+let i = 0;
+
+function escribir(){
+
+    if(i < texto.length){
+
+        document.getElementById("typing").innerHTML += texto.charAt(i);
+
+        i++;
+
+        setTimeout(escribir,70);
+
+    }
+
+}
+
+window.onload = escribir;
+
+
+/* ==========================================
+      RAZONES
+========================================== */
+
+const razones = [
+
+"Porque apareciste en mi vida cuando menos lo esperaba.",
+
+"Porque tu sonrisa consigue alegrar incluso mis días más grises.",
+
+"Porque haces que cualquier conversación sea mi momento favorito.",
+
+"Porque contigo aprendí que el amor también puede sentirse como paz.",
+
+"Porque siempre logras sacarme una sonrisa.",
+
+"Porque me inspiras a ser una mejor persona.",
+
+"Porque eres increíble tal y como eres.",
+
+"Porque tu forma de ver el mundo me encanta.",
+
+"Porque nunca me canso de escucharte.",
+
+"Porque haces especial cualquier día.",
+
+"Porque haces que mi corazón sonría sin darme cuenta.",
+
+"Porque me encanta imaginar un futuro a tu lado.",
+
+"Porque siempre consigues sacar lo mejor de mí.",
+
+"Porque cada día encuentro una razón nueva para admirarte.",
+
+"Porque tu felicidad también se convierte en la mía.",
+
+"Porque tienes una forma única de hacer especial cualquier momento.",
+
+"Porque me haces sentir que todo estará bien.",
+
+"Porque tus palabras siempre llegan en el momento indicado.",
+
+"Porque tu forma de ser es una de las cosas más bonitas que conozco.",
+
+"Porque haces que mi mundo tenga más color.",
+
+"Porque eres la persona con la que quiero compartir mis mejores recuerdos.",
+
+"Porque siempre consigues hacerme reír.",
+
+"Porque me encanta cómo ves la vida.",
+
+"Porque haces que los pequeños detalles sean inolvidables.",
+
+"Porque tu forma de querer es sincera y hermosa.",
+
+"Porque me das tranquilidad con solo saber que existes.",
+
+"Porque eres una inspiración para mí.",
+
+"Porque haces que quiera dar lo mejor de mí cada día.",
+
+"Porque me encanta cuando hablas de las cosas que te apasionan.",
+
+"Porque siempre tienes una manera de sorprenderme.",
+
+"Porque me haces sentir comprendido.",
+
+"Porque nunca dejas de creer en mí.",
+
+"Porque admiro la fortaleza que hay en ti.",
+
+"Porque cada momento contigo tiene un significado especial.",
+
+"Porque haces que cualquier plan sea perfecto.",
+
+"Porque me encanta compartir mis sueños contigo.",
+
+"Porque tienes un corazón lleno de bondad.",
+
+"Porque haces que mi vida sea mucho más bonita.",
+
+"Porque eres una persona increíble.",
+
+"Porque siempre encuentras una razón para sonreír.",
+
+"Porque me encanta cómo iluminas la vida de quienes te rodean.",
+
+"Porque haces que los días normales se conviertan en recuerdos especiales.",
+
+"Porque nunca dejas de sorprenderme con tu forma de ser.",
+
+"Porque me haces sentir afortunado.",
+
+"Porque siempre consigues darme paz.",
+
+"Porque me encanta descubrir nuevas cosas contigo.",
+
+"Porque haces que mi corazón se sienta en casa.",
+
+"Porque eres mi pensamiento favorito.",
+
+"Porque haces que cualquier conversación sea interesante.",
+
+"Porque siempre sabes cómo alegrar mi día.",
+
+"Porque me encanta la persona que soy cuando estoy contigo.",
+
+"Porque haces que todo tenga más sentido.",
+
+"Porque eres una de las mejores cosas que me han pasado.",
+
+"Porque me haces creer que los sueños pueden cumplirse.",
+
+"Porque siempre consigues emocionarme.",
+
+"Porque tu forma de cuidar a los demás me enamora.",
+
+"Porque haces que quiera seguir creciendo.",
+
+"Porque eres auténtica y eso te hace aún más especial.",
+
+"Porque me encanta compartir mis alegrías contigo.",
+
+"Porque haces que cualquier lugar se sienta especial.",
+
+"Porque siempre encuentras la manera de hacerme sonreír.",
+
+"Porque me encanta pensar en todos los momentos que viviremos.",
+
+"Porque haces que cada día tenga algo bonito.",
+
+"Porque siempre consigues tranquilizarme.",
+
+"Porque admiro tu forma de enfrentar la vida.",
+
+"Porque me haces sentir importante.",
+
+"Porque eres una persona llena de luz.",
+
+"Porque haces que todo parezca un poco más fácil.",
+
+"Porque siempre me animas a seguir adelante.",
+
+"Porque me encanta celebrar tus logros.",
+
+"Porque haces que quiera cuidar de ti.",
+
+"Porque tu alegría es contagiosa.",
+
+"Porque siempre encuentro paz al pensar en ti.",
+
+"Porque eres alguien a quien nunca dejaré de admirar.",
+
+"Porque haces que cada recuerdo contigo tenga un valor enorme.",
+
+"Porque siempre consigues hacerme sentir mejor.",
+
+"Porque me encanta tu forma de expresar lo que sientes.",
+
+"Porque haces que mi corazón lata con más fuerza.",
+
+"Porque eres parte de mis pensamientos más felices.",
+
+"Porque haces que cualquier momento sea suficiente.",
+
+"Porque siempre consigues sorprenderme con un detalle.",
+
+"Porque me encanta cómo haces sentir importantes a los demás.",
+
+"Porque eres paciente incluso cuando las cosas se complican.",
+
+"Porque haces que quiera construir recuerdos contigo.",
+
+"Porque siempre consigues darme esperanza.",
+
+"Porque me encanta todo lo que aprendo a tu lado.",
+
+"Porque haces que mi vida sea más feliz.",
+
+"Porque siempre tienes un lugar especial en mi corazón.",
+
+"Porque me encanta imaginar todas las aventuras que nos esperan.",
+
+"Porque haces que sonría incluso cuando nadie me ve.",
+
+"Porque siempre consigues llenar mi corazón de tranquilidad.",
+
+"Porque eres una persona maravillosa.",
+
+"Porque haces que quiera compartir cada etapa de mi vida contigo.",
+
+"Porque me encanta la forma en que haces felices a los demás.",
+
+"Porque siempre consigues que todo parezca posible.",
+
+"Porque haces que mi corazón te elija una y otra vez.",
+
+"Porque nunca dejas de inspirarme.",
+
+"Porque me encanta todo lo que eres.",
+
+"Porque haces que cada día valga la pena.",
+
+"Porque eres mi lugar favorito, sin importar dónde estés.",
+
+
+
+
+];
+
+let numero = 0;
+
+const cards = document.getElementById("cards");
+
+function mostrarRazon(){
+
+    if(numero >= razones.length){
+
+        return;
+
+    }
+
+    const card = document.createElement("div");
+
+    card.className = "card";
+
+    card.innerHTML =
+
+    `<h3>❤️ Razón #${numero+1}</h3>
+
+    <p>${razones[numero]}</p>`;
+
+    card.style.opacity = "0";
+
+    card.style.transform = "translateY(40px)";
+
+    cards.appendChild(card);
+
+    setTimeout(()=>{
+
+        card.style.transition=".7s";
+
+        card.style.opacity="1";
+
+        card.style.transform="translateY(0px)";
+
+    },100);
+
+    numero++;
+
+}
+
+document
+.getElementById("nextReason")
+.onclick = mostrarRazon;
+
+
+/* ==========================================
+        CORAZONES
+========================================== */
+
+function crearCorazon(){
+
+    const heart = document.createElement("div");
+
+    heart.innerHTML = "❤️";
+
+    heart.style.position="fixed";
+
+    heart.style.left=Math.random()*100+"vw";
+
+    heart.style.top="100vh";
+
+    heart.style.fontSize=(Math.random()*20+15)+"px";
+
+    heart.style.opacity=".7";
+
+    heart.style.pointerEvents="none";
+
+    heart.style.zIndex="100";
+
+    document.body.appendChild(heart);
+
+    let y = 100;
+
+    const subir = setInterval(()=>{
+
+        y--;
+
+        heart.style.top = y+"vh";
+
+        if(y<-10){
+
+            clearInterval(subir);
+
+            heart.remove();
+
+        }
+
+    },25);
+
+}
+
+setInterval(crearCorazon,1200);
+
+
+/* ==========================================
+      MÚSICA
+========================================== */
+
+const music = document.getElementById("music");
+
+const musicButton =
+document.getElementById("musicButton");
+
+let reproduciendo = false;
+
+musicButton.onclick = ()=>{
+
+    if(!reproduciendo){
+
+        music.play();
+
+        reproduciendo=true;
+
+        musicButton.innerHTML="⏸️";
+
+    }
+
+    else{
+
+        music.pause();
+
+        reproduciendo=false;
+
+        musicButton.innerHTML="🎵";
+
+    }
+
+}
+
+
+/* ==========================================
+      BOTÓN SECRETO
+========================================== */
+
+document
+.getElementById("secret")
+.onclick = ()=>{
+
+confetti({
+
+particleCount:250,
+
+spread:180,
+
+origin:{y:.6}
+
+});
+
+alert("❤️ La razón #101 llegará al final del proyecto... ❤️");
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</body>
+
+</html>
